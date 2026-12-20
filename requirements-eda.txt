@@ -1,0 +1,5 @@
+# Python 3.12
+pandas==2.3.3
+numpy==2.2.6
+matplotlib==3.10.7
+ipykernel==6.30.1
